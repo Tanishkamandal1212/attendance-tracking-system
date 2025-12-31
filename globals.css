@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f9fafb;
+  color: #111827;
+}
+/* -----------------------------
+   Global Reset
+----------------------------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #f7f8fa;
+  color: #111827;
+}
+
+/* -----------------------------
+   Scrollbar Styling
+----------------------------- */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #d1d5db;
+  border-radius: 9999px;
+}
+
+/* -----------------------------
+   React Calendar (basic only)
+----------------------------- */
+.react-calendar {
+  width: 100%;
+  border: none;
+  font-family: "Inter", sans-serif;
+}
+
+.react-calendar__navigation__label__labelText {
+  font-weight: 600;
+}
+
+.react-calendar__tile--active {
+  background-color: #c3ebfa;
+  color: black;
+}
+
+/* -----------------------------
+   CSS Variables (Light Mode)
+----------------------------- */
+:root {
+  --radius: 0.625rem;
+
+  --background: #ffffff;
+  --foreground: #111827;
+
+  --primary: #111827;
+  --primary-foreground: #ffffff;
+
+  --secondary: #f3f4f6;
+  --secondary-foreground: #111827;
+
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #9ca3af;
+}
+
+/* -----------------------------
+   Dark Mode
+----------------------------- */
+.dark {
+  --background: #111827;
+  --foreground: #f9fafb;
+
+  --primary: #f9fafb;
+  --primary-foreground: #111827;
+
+  --secondary: #1f2933;
+  --secondary-foreground: #f9fafb;
+
+  --border: rgba(255, 255, 255, 0.1);
+  --input: rgba(255, 255, 255, 0.15);
+  --ring: #6b7280;
+}
